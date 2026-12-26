@@ -29,11 +29,12 @@ css/style.css        all styles, with a table of contents at the top
 js/library.js        the arithmetic: page number ↔ page text, search
 js/translations.js   interface text in six languages
 js/main.js           state, rendering, events and the address
+tests/               tests: arithmetic, translations, markup
 favicon.svg          icon
 library.webp         looped animation for this README
 preview.jpg          picture for link previews
 404.html             "page not found" page
-package.json         dev server (five-server)
+package.json         dev server (five-server) and the test script
 .nvmrc               Node.js version (26)
 .nojekyll            tells GitHub to publish the files as they are
 ```
@@ -117,6 +118,20 @@ yarn dev
 ```
 
 It opens `http://localhost:5500` and reloads the page every time you save a file.
+
+## Tests
+
+```sh
+yarn test
+```
+
+There is no test runner and nothing to install: each file in `tests/` is a plain
+script that uses `node:assert` and stops at the first mistake. Run one on its own
+with `node tests/library.test.js`.
+
+- `library.test.js` — the order of the pages, conversion between text and number, search
+- `translations.test.js` — every language has every text and all plural forms
+- `markup.test.js` — `index.html` has the ids, texts and files the scripts expect
 
 ## Publish
 

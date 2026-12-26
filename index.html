@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>The Library of Babel</title>
+    <meta
+      name="description"
+      content="Borges’s Library of Babel, page by page: every possible page of 3,200 characters is here exactly once. Write something no one has ever written and see where it already stands."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vakhula.github.io/library-of-babel/" />
+    <meta property="og:title" content="The Library of Babel" />
+    <meta
+      property="og:description"
+      content="Write something no one has ever written. Its page is already here."
+    />
+    <meta property="og:image" content="https://vakhula.github.io/library-of-babel/preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Library of Babel: the title above a page of random letters"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+
+  <!--
+    The text below is the English version. js/main.js replaces everything marked
+    with a data-i18n attribute when the language changes.
+  -->
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="hero">
+      <p class="overline reveal" data-i18n="overline">After Jorge Luis Borges · 1941</p>
+      <h1 class="title reveal">
+        <span data-i18n="titleTop">The Library</span><br />
+        <em data-i18n="titleEm">of Babel</em>
+      </h1>
+      <p class="lede reveal" data-i18n-html="lede">
+        Every page that can be written with 3,200 characters from an alphabet of 29 symbols is
+        shelved here exactly once: <span class="nowrap">29<sup>3200</sup> pages.</span> Among them
+        is a true account of your tomorrow, and vastly more false ones, with nothing to tell them
+        apart.
+      </p>
+    </header>
+
+    <main class="stage reveal">
+      <nav class="languages" id="languages" data-i18n-label="language">
+        <button type="button" data-lang="en" title="English" aria-label="English">en</button>
+        <button type="button" data-lang="de" title="Deutsch" aria-label="Deutsch">de</button>
+        <button type="button" data-lang="it" title="Italiano" aria-label="Italiano">it</button>
+        <button type="button" data-lang="fr" title="Français" aria-label="Français">fr</button>
+        <button type="button" data-lang="es" title="Español" aria-label="Español">es</button>
+        <button type="button" data-lang="uk" title="Українська" aria-label="Українська">uk</button>
+      </nav>
+
+      <form class="search" id="search-form" role="search">
+        <div class="search-field">
+          <textarea
+            class="search-input"
+            id="search-input"
+            rows="1"
+            autocomplete="off"
+            spellcheck="false"
+            data-i18n-placeholder="searchPlaceholder"
+            data-i18n-label="searchPlaceholder"
+          ></textarea>
+        </div>
+        <div class="search-footer">
+          <p class="status" id="status" role="status"></p>
+          <button class="search-submit" data-i18n="find">Find its page →</button>
+        </div>
+      </form>
+
+      <section class="book">
+        <div class="book-bar">
+          <div class="page-meta">
+            <span class="page-word" data-i18n="page">Page</span>
+            <button type="button" class="page-label" id="page-label"></button>
+            <span class="page-exponent" id="page-exponent"></span>
+          </div>
+
+          <nav class="pager" data-i18n-label="pagination">
+            <button
+              type="button"
+              id="first-btn"
+              data-i18n-title="firstPage"
+              data-i18n-label="firstPage"
+            >
+              «
+            </button>
+            <button
+              type="button"
+              id="prev-btn"
+              data-i18n-title="prevPage"
+              data-i18n-label="prevPage"
+            >
+              ‹
+            </button>
+            <form class="jump" id="jump-form">
+              <input
+                class="page-input"
+                id="page-input"
+                inputmode="numeric"
+                autocomplete="off"
+                spellcheck="false"
+                data-i18n-label="goToPage"
+              />
+              <button class="jump-submit" data-i18n="go" data-i18n-title="goToPage">go</button>
+            </form>
+            <button
+              type="button"
+              id="next-btn"
+              data-i18n-title="nextPage"
+              data-i18n-label="nextPage"
+            >
+              ›
+            </button>
+            <button
+              type="button"
+              id="last-btn"
+              data-i18n-title="lastPage"
+              data-i18n-label="lastPage"
+            >
+              »
+            </button>
+            <button type="button" class="wander" id="random-btn" data-i18n-title="wanderTitle">
+              <span data-i18n="wander">wander</span>&nbsp;<span aria-hidden="true">➚</span>
+            </button>
+          </nav>
+        </div>
+
+        <div class="sheet">
+          <pre class="page-text" id="page-text"></pre>
+        </div>
+
+        <div class="book-actions">
+          <button type="button" id="copy-btn">
+            <span aria-hidden="true">⧉</span>&nbsp;<span data-i18n="copy">copy</span>
+          </button>
+          <button type="button" id="download-btn">
+            <span aria-hidden="true">↓</span>&nbsp;<span data-i18n="download">download .txt</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="how">
+        <details>
+          <summary data-i18n="howSummary">How it works</summary>
+          <div data-i18n-html="howBody">
+            <p>
+              Nothing is stored and nothing is invented. A page’s text <em>is</em> its number,
+              written with 29 symbols instead of ten digits: the space&nbsp;=&nbsp;0,
+              <code>a</code>&nbsp;=&nbsp;1, <code>b</code>&nbsp;=&nbsp;2, … the
+              period&nbsp;=&nbsp;28, lowest digit first. Turning the page adds one. Searching runs
+              the arithmetic backwards: your words become a number, and that number is the page that
+              holds them and nothing else.
+            </p>
+            <p>
+              The page itself comes from Borges: forty lines of about eighty characters, no
+              capitals, no digits, and only the comma and the period for punctuation.
+            </p>
+            <p>
+              The catch is in the address. A page number is never shorter than the text on the page,
+              and it can run to 4,680 digits. To know where a page is, you already have to know what
+              it says.
+            </p>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <p class="quote" data-i18n="quote">
+        “The certainty that everything is written annuls us, or makes phantoms of us.”
+      </p>
+      <p class="credit" data-i18n="credit">— Jorge Luis Borges, The Library of Babel</p>
+    </footer>
+  </body>
+</html>

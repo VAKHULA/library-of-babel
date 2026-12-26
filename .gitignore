@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# logs
+*.log
+
+# system and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# local settings
+.env*
+.claude/

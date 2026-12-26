@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Page not found · The Library of Babel</title>
+    <link rel="icon" href="/library-of-babel/favicon.svg" />
+    <!--
+      GitHub Pages shows this page at any address, so its links start from the
+      root of the site and its styles are inline.
+    -->
+    <style>
+      :root {
+        --ink: #0d0b08;
+        --parchment: #e9e0cc;
+        --parchment-dim: #9c917b;
+        --gold: #d2a350;
+        --serif: 'Fraunces', 'Playfair Display', Georgia, 'Times New Roman', serif;
+        --mono: ui-monospace, 'SF Mono', Menlo, 'Cascadia Mono', Consolas, monospace;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        color: var(--parchment);
+        font-family: var(--serif);
+        text-align: center;
+        background: radial-gradient(1200px 700px at 50% -10%, #1d1812 0%, transparent 60%)
+          var(--ink);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--gold);
+        text-underline-offset: 0.2em;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+
+      .site-header {
+        padding: 2rem 1.5rem 0;
+      }
+
+      .site-name {
+        font-family: var(--mono);
+        font-size: 0.75rem;
+        letter-spacing: 0.26em;
+        text-transform: uppercase;
+        text-decoration: none;
+      }
+
+      main {
+        margin: auto;
+        padding: 3rem 1.5rem 6rem;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.4rem, 7vw, 5rem);
+        font-weight: 320;
+        line-height: 1;
+        letter-spacing: -0.015em;
+      }
+
+      p {
+        margin: 1.6rem 0 0;
+        line-height: 1.7;
+        color: var(--parchment-dim);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-name" href="/library-of-babel/">The Library of Babel</a>
+    </header>
+
+    <main>
+      <h1>Page not found</h1>
+      <p>
+        Every possible page is in the library, but this address leads to none of them.
+        <a href="/library-of-babel/">Go to the library</a>
+      </p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "library-of-babel",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "five-server"
+  },
+  "devDependencies": {
+    "five-server": "^0.4.5"
+  }
+}
